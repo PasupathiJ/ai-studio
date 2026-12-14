@@ -1,0 +1,258 @@
+
+# ==========================================
+# AI STUDIO PLATFORM
+# Personal Studio | Venture Studio | Trade OS
+# ==========================================
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets/
+credentials/
+
+# ==========================================
+# Python
+# ==========================================
+
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+.python-version.local
+
+# Python build artifacts
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+
+# Python testing and linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+.hypothesis/
+
+# UV and package caches
+.uv-cache/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================================
+# Node.js / TypeScript / Next.js
+# ==========================================
+
+node_modules/
+.next/
+.nuxt/
+.output/
+out/
+.turbo/
+.vercel/
+.parcel-cache/
+.pnpm-store/
+.vite/
+.storybook-cache/
+storybook-static/
+
+*.tsbuildinfo
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+eslintcache
+.eslintcache
+
+# ==========================================
+# Testing and browser automation
+# ==========================================
+
+test-results/
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+blob-report/
+.browser-cache/
+screenshots/
+traces/
+
+# ==========================================
+# AI models and runtime data
+# ==========================================
+
+models/
+model_weights/
+checkpoints/
+huggingface_cache/
+transformers_cache/
+.ollama/
+.hermes/
+.openclaw/
+.langgraph_api/
+
+*.safetensors
+*.gguf
+*.onnx
+*.pth
+*.ckpt
+
+# ==========================================
+# AI agent local configuration
+# ==========================================
+
+.claude/settings.local.json
+.claude/worktrees/
+.codex/
+.mcp.local.json
+AGENTS.local.md
+
+# ==========================================
+# Generated studio artifacts
+# ==========================================
+
+artifacts/
+outputs/
+generated/
+workspace/
+workspaces/
+renders/
+rendered/
+recordings/
+downloads/
+temp/
+tmp/
+
+# Generated audio and video
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.aac
+*.m4a
+
+# ==========================================
+# Database and application runtime data
+# ==========================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+
+data/
+postgres_data/
+redis_data/
+pgadmin_data/
+redisinsight_data/
+docker-data/
+
+# Background jobs
+celerybeat-schedule*
+celerybeat.pid
+*.pid
+
+# Logs and monitoring
+logs/
+*.log
+
+# ==========================================
+# Trade OS private data
+# ==========================================
+
+trading-data/
+broker-credentials/
+account-statements/
+trade-exports/
+portfolio-snapshots/
+market-data/
+
+# ==========================================
+# Infrastructure
+# ==========================================
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# ==========================================
+# Vendor repositories
+# ==========================================
+
+vendor/
+studio-vendor/
+
+# ==========================================
+# Operating system
+# ==========================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# IDE and editor
+# ==========================================
+
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# Keep shared VS Code settings and tasks
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# ==========================================
+# IMPORTANT: KEEP DEPENDENCY LOCK FILES
+# ==========================================
+
+!uv.lock
+!pnpm-lock.yaml
+!package-lock.json
+!pyproject.toml
+!package.json
+!pnpm-workspace.yaml
+!compose.yaml
+!Dockerfile
+!.python-version
+!.node-version
+!.gitignore
